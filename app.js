@@ -34,7 +34,7 @@ let courses = [
 // Home route
 app.get('/', (req, res) => {
   res.json({
-    message: 'Course API is running successfully',
+    message: 'Course API v1.1 deployed successfully',
     version: 'v1.1-api',
     database: DB_URL,
     endpoints: {
